@@ -1,0 +1,96 @@
+{
+  "en": {
+    "songTemplates": [
+      "{adj} {noun}",
+      "The {noun} of {adj}",
+      "{adj} {noun} {suffix}",
+      "{prefix} {adj} {noun}",
+      "{adj} {noun} and {noun}"
+    ],
+    "prefixes": ["Midnight", "Silent", "Wild", "Broken", "Golden", "Silver", "Lost", "Neon", "Hollow", "Frozen", "Burning", "Endless", "Faded", "Crimson", "Electric", "Velvet", "Crystal", "Phantom", "Savage", "Tender", "Raging", "Whispering", "Thunderous"],
+    "adjectives": ["Dark", "Sweet", "Wild", "Broken", "Golden", "Silver", "Lost", "Neon", "Hollow", "Frozen", "Burning", "Endless", "Faded", "Crimson", "Electric", "Velvet", "Crystal", "Phantom", "Savage", "Tender", "Raging", "Whispering", "Thunderous", "Melancholy", "Radiant", "Distant", "Sacred", "Eternal", "Fragile", "Mighty"],
+    "nouns": ["Dreams", "Hearts", "Lights", "Shadows", "Rivers", "Skies", "Fires", "Waves", "Tears", "Voices", "Nights", "Stars", "Walls", "Wings", "Hands", "Eyes", "Lies", "Ghosts", "Rain", "Fields", "Shores", "Echoes", "Bones", "Maps", "Silence", "Thunder", "Whispers", "Cries", "Smiles", "Dances"],
+    "suffixes": [" (Remix)", " (Live)", " (Acoustic)", " (Orchestral)", " (Radio Edit)", " (Extended Mix)"],
+    "artistTemplates": [
+      "{firstName} {lastName}",
+      "The {bandWord}",
+      "{firstName} & The {bandWord}",
+      "DJ {lastName}",
+      "{bandWord} {bandSuffix}"
+    ],
+    "firstNames": ["John", "Emma", "Michael", "Sarah", "David", "Lisa", "James", "Mary", "Robert", "Patricia", "William", "Jennifer", "Richard", "Linda", "Thomas", "Elizabeth", "Charles", "Margaret", "Joseph", "Susan", "Daniel", "Jessica", "Paul", "Karen", "Mark", "Nancy"],
+    "lastNames": ["Smith", "Watson", "Brown", "Johnson", "Williams", "Jones", "Garcia", "Miller", "Davis", "Rodriguez", "Martinez", "Hernandez", "Lopez", "Gonzalez", "Wilson", "Anderson", "Taylor", "Thomas", "Moore", "Jackson", "Martin", "Lee", "Walker", "Hall", "Allen", "Young"],
+    "bandWords": ["Wolves", "Eagles", "Shadows", "Lights", "Waves", "Stones", "Riders", "Ghosts", "Rebels", "Saints", "Wanderers", "Outlaws", "Pioneers", "Voyagers", "Nomads", "Legends", "Heroes", "Angels", "Demons", "Phoenix"],
+    "bandSuffixes": ["Band", "Collective", "Project", "Experience", "Orchestra", "Ensemble", "Crew", "Nation", "Alliance", "Movement"],
+    "albumTemplates": [
+      "{adj} {noun}",
+      "The {noun} of {adj}",
+      "{prefix} {noun}",
+      "{noun} {preposition} {noun}"
+    ],
+    "albumPrefixes": ["Awakening", "Journey", "Reflections", "Horizons", "Dreamscape", "Nightfall", "Paradise", "Mystery", "Destiny", "Revolution", "Evolution", "Genesis", "Phoenix", "Eternity", "Infinity", "Timeless", "Momentum", "Legacy", "Origins", "Voyage"],
+    "albumAdjectives": ["Dark", "Light", "Eternal", "Mortal", "Sacred", "Profane", "Hidden", "Lost", "Found", "Broken", "Healed", "Wild", "Tame", "Silent", "Loud", "Empty", "Full", "Ancient", "Modern", "Future"],
+    "albumNouns": ["Dreams", "Reality", "Time", "Space", "Soul", "Mind", "Body", "Heart", "Earth", "Sky", "Ocean", "Mountain", "Forest", "Desert", "City", "Kingdom", "Empire", "Universe", "Galaxy", "Dimension"],
+    "prepositions": ["of", "in", "through", "beyond", "under", "over", "between", "among", "within", "without"],
+    "genres": ["Pop", "Rock", "Jazz", "Blues", "Classical", "Electronic", "Hip-Hop", "Folk", "Metal", "Soul", "Reggae", "Country", "R&B", "Indie", "Alternative", "Punk", "Funk", "Disco", "Trance", "Latin", "K-Pop", "EDM", "House", "Techno", "Ambient", "Grunge", "Ska", "Gospel", "Bluegrass", "Opera"],
+    "reviews": [
+      "A hauntingly beautiful record that lingers long after the last note fades.",
+      "Raw energy and polished production make this an instant classic.",
+      "Every track feels like a journey through uncharted emotional territory.",
+      "A bold sonic experiment that mostly pays off brilliantly.",
+      "Smooth, soulful, and utterly captivating from start to finish.",
+      "The kind of album you discover at 2am and never quite forget.",
+      "Anthemic choruses meet intimate verses in a delicate balance.",
+      "Layers of texture and melody reward repeated listens.",
+      "A passionate performance that elevates every song.",
+      "Innovative arrangements that push genre boundaries with confidence."
+    ]
+  },
+  "de": {
+    "songTemplates": [
+      "{adj} {noun}",
+      "Der {noun} der {adj}",
+      "{prefix} {adj} {noun}",
+      "{adj} {noun} {suffix}",
+      "{noun} und {noun}"
+    ],
+    "prefixes": ["Mitternachts", "Stillen", "Wilden", "Gebrochenen", "Goldenen", "Silbernen", "Verlorenen", "Neon", "Hohlen", "Gefrorenen", "Brennenden", "Endlosen", "Verblassten", "Karmesinroten", "Elektrischen", "Samtenen", "Kristallenen", "Phantom", "Wilden", "Zarten", "Tosenden", "Flüsternden", "Donnernden"],
+    "adjectives": ["Dunkle", "Süße", "Wilde", "Gebrochene", "Goldene", "Silberne", "Verlorene", "Neon", "Hohle", "Gefrorene", "Brennende", "Endlose", "Verblasste", "Karmesinrote", "Elektrische", "Samtene", "Kristallene", "Phantom", "Wilde", "Zarte", "Tosende", "Flüsternde", "Donnernde", "Melancholische", "Strahlende", "Ferne", "Heilige", "Ewige", "Zerbrechliche", "Mächtige"],
+    "nouns": ["Träume", "Herzen", "Lichter", "Schatten", "Flüsse", "Himmel", "Feuer", "Wellen", "Tränen", "Stimmen", "Nächte", "Sterne", "Wände", "Flügel", "Hände", "Augen", "Lügen", "Geister", "Regen", "Felder", "Ufer", "Echos", "Knochen", "Karten", "Stille", "Donner", "Flüstern", "Schreie", "Lächeln", "Tänze"],
+    "suffixes": [" (Remix)", " (Live)", " (Akustisch)", " (Orchestral)", " (Radio Edit)", " (Extended Mix)"],
+    "artistTemplates": [
+      "{firstName} {lastName}",
+      "Die {bandWord}",
+      "{firstName} & Die {bandWord}",
+      "DJ {lastName}",
+      "{bandWord} {bandSuffix}"
+    ],
+    "firstNames": ["Max", "Emma", "Leon", "Mia", "Lukas", "Hanna", "Felix", "Sophie", "Jonas", "Marie", "Paul", "Lea", "Finn", "Lena", "Tobias", "Julia", "Niklas", "Laura", "Julian", "Anna", "Tim", "Sarah", "Jan", "Lisa", "Luis", "Emilia", "Noah", "Lina", "Elias", "Ida"],
+    "lastNames": ["Schmidt", "Müller", "Weber", "Wagner", "Becker", "Hoffmann", "Schulze", "Koch", "Bauer", "Richter", "Klein", "Wolf", "Schröder", "Neumann", "Schwarz", "Zimmermann", "Braun", "Krüger", "Hofmann", "Hartmann", "Lange", "Schmitt", "Werner", "Schmitz", "Krause", "Meier", "Lehmann", "Schmid", "Schulz", "Mayer"],
+    "bandWords": ["Wölfe", "Adler", "Schatten", "Lichter", "Wellen", "Steine", "Reiter", "Geister", "Rebellen", "Heiligen", "Wanderer", "Gesetzlose", "Pioniere", "Entdecker", "Nomaden", "Legenden", "Helden", "Engel", "Dämonen", "Phönix"],
+    "bandSuffixes": ["Band", "Kollektiv", "Projekt", "Erfahrung", "Orchester", "Ensemble", "Crew", "Nation", "Allianz", "Bewegung"],
+    "albumTemplates": [
+      "{adj} {noun}",
+      "Der {noun} der {adj}",
+      "{prefix} {noun}",
+      "{noun} {preposition} {noun}"
+    ],
+    "albumPrefixes": ["Erwachen", "Reise", "Reflexionen", "Horizonte", "Traumland", "Nachtfall", "Paradies", "Geheimnis", "Schicksal", "Revolution", "Evolution", "Genesis", "Phönix", "Ewigkeit", "Unendlichkeit", "Zeitlos", "Momentum", "Vermächtnis", "Ursprünge", "Voyage"],
+    "albumAdjectives": ["Dunkle", "Helle", "Ewige", "Sterbliche", "Heilige", "Profane", "Versteckte", "Verlorene", "Gefundene", "Gebrochene", "Geheilte", "Wilde", "Zahme", "Stille", "Laute", "Leere", "Voller", "Alte", "Moderne", "Zukünftige"],
+    "albumNouns": ["Träume", "Realität", "Zeit", "Raum", "Seele", "Geist", "Körper", "Herz", "Erde", "Himmel", "Ozean", "Berg", "Wald", "Wüste", "Stadt", "Königreich", "Imperium", "Universum", "Galaxie", "Dimension"],
+    "prepositions": ["von", "in", "durch", "jenseits", "unter", "über", "zwischen", "unter", "innerhalb", "ohne"],
+    "genres": ["Pop", "Rock", "Jazz", "Blues", "Klassik", "Elektronisch", "Hip-Hop", "Folk", "Metal", "Soul", "Reggae", "Country", "R&B", "Indie", "Alternative", "Punk", "Funk", "Disco", "Trance", "Latin", "K-Pop", "EDM", "House", "Techno", "Ambient", "Grunge", "Ska", "Gospel", "Bluegrass", "Oper"],
+    "reviews": [
+      "Eine atemberaubend schöne Platte, die lange nach dem letzten Ton nachhallt.",
+      "Roh und doch poliert - ein sofortiger Klassiker.",
+      "Jeder Track fühlt sich an wie eine Reise durch unerforschtes emotionales Terrain.",
+      "Ein mutiges Klangexperiment, das großartig funktioniert. ★★★★",
+      "Sanft, seelenvoll und absolut fesselnd von Anfang bis Ende. ★★★★★",
+      "Die Art von Album, das man um 2 Uhr morgens entdeckt und nie vergisst.",
+      "Hymnenhafte Refrains treffen auf intime Verse. ★★★★",
+      "Schichten von Textur und Melodie belohnen wiederholtes Hören.",
+      "Eine leidenschaftliche Performance, die jeden Song erhebt.",
+      "Innovative Arrangements, die Genregrenzen verschieben."
+    ]
+  }
+}

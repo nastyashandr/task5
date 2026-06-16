@@ -1,0 +1,58 @@
+.cover-thumb {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.gallery-card {
+  transition: transform 0.2s, box-shadow 0.2s;
+  cursor: pointer;
+}
+
+.gallery-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+.gallery-card img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.rotate-icon {
+  transition: transform 0.2s;
+}
+
+.rotate-icon.open {
+  transform: rotate(180deg);
+}
+
+.play-btn.playing {
+  background-color: var(--bs-success) !important;
+}
+
+@media (max-width: 768px) {
+  .cover-thumb {
+    width: 100px;
+    height: 100px;
+  }
+
+  .table-responsive {
+    font-size: 12px;
+  }
+
+  .container-fluid {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+}
+
+audio {
+  border-radius: 30px;
+}
+
+audio::-webkit-media-controls-panel {
+  background-color: #2c3e50;
+}
